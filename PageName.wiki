@@ -1,0 +1,15 @@
+#summary One-sentence summary of this page.
+#labels cloud,communications,media,server,mobicents,jsr309,mediaservercontrol,mgcp
+
+= Mobicents Multimedia Server =
+
+MMS is a leading real time rich media server designed for cloud scale deployments.
+
+MMS is an Open Source project lead by TeleStax, Inc. and developed collaboratively by a community of individual and enterprise contributors.
+
+= TeleStax Projects  =
+
+TeleStax leads and supports professionally the following Open Source Cloud Communications projects: 
+  * [/p/mediaserver Multimedia Server]
+  * [/p/telscale TelScale (SIP Servlets)]
+  * [/p/mobicents The Mobicents Projects]
