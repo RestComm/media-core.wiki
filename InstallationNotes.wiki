@@ -1,15 +1,24 @@
 How to install time wheel media server implementation and run tck tests.
 
 1) Compilation - to compile media server run mvn clean install under root folder.
-2) Running - go to bootstrap/target/mms-server.dir folder and run run.sh
+
+2) Running - go to bootstrap/target/mms-server.dir folder and run run.sh or run.bat depending on OS.
+
 3) JSR 309 TCK configuration - The JSR 309 TCK is located in jsr-309-tck folder.You will have to change 2 files : 
+
    mixeradaptertest.properties
+
    TCK.properties
+
 In both of them replace file:///opt/mobsource/media/ with path of root folder of media server installation.
+
 4) After changes run launch-TCK.sh in same folder to start a test
+
 5) Configuration notes.
+
 Under bootstrap/target/mms-server.dir/deploy you have server-beans.xml.
 You can set following items :
+
  -- MGCP Transactions Pool size : under MGCP bean you have pool size. This property defines number of mgcp transactions that can be handled simultaniously ( in 20-40ms timeframe ).Higher load means more packets need to be handled , so this number may be incremented.
  
  -- Endpoints : number of endpoints for each type can be configured by changing name pattern.If you need 50 endpoints set [1..50] instead of values currently set.Name of endpoints can be changed in name patterns also.
