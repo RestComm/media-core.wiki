@@ -2,7 +2,7 @@
 = How to install MMS implementation and verify compliance with JSR 309 =
 
   # Checkout main git revision [https://code.google.com/p/mediaserver/source/browse/?r=b7ab801ffca891192a1f8dbc86da0c3a10571c80 b7ab801ffca8]
-  # Compilation - to compile media server run mvn clean install under root folder.
+  # Compilation - to compile media server run {{{ mvn clean install }}} under root folder.
   # Running - go to bootstrap/target/mms-server.dir folder and run run.sh or run.bat depending on OS.
   # JSR 309 TCK configuration - The JSR 309 TCK is located in jsr-309-tck folder.You will have to change 2 files : 
     * mixeradaptertest.properties
