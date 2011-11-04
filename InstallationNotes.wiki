@@ -1,20 +1,15 @@
+#labels mms,jsr309,certified,howto,build,run,media,server,mobicents
 How to install time wheel media server implementation and run tck tests.
 
-# Checkout git revision b7ab801ffca8
-
-# Compilation - to compile media server run mvn clean install under root folder.
-
-# Running - go to bootstrap/target/mms-server.dir folder and run run.sh or run.bat depending on OS.
-
-# JSR 309 TCK configuration - The JSR 309 TCK is located in jsr-309-tck folder.You will have to change 2 files : 
-  * mixeradaptertest.properties
-  * TCK.properties
-
-In both of them replace file:///opt/mobsource/media/ with path of root folder of media server installation.
-
-# After changes run launch-TCK.sh in same folder to start a test
-
-# Configuration notes.
+  # Checkout main git revision b7ab801ffca8
+  # Compilation - to compile media server run mvn clean install under root folder.
+  # Running - go to bootstrap/target/mms-server.dir folder and run run.sh or run.bat depending on OS.
+  # JSR 309 TCK configuration - The JSR 309 TCK is located in jsr-309-tck folder.You will have to change 2 files : 
+    * mixeradaptertest.properties
+    * TCK.properties  
+    In both of them replace file:///opt/mobsource/media/ with path of root folder of media server installation.
+  # After changes run launch-TCK.sh in same folder to start a test
+  # Configuration notes.
 
 Under bootstrap/target/mms-server.dir/deploy you have server-beans.xml.
 You can set following items :
