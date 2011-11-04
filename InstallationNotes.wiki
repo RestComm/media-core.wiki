@@ -1,5 +1,5 @@
 #labels mms,jsr309,certified,howto,build,run,media,server,mobicents
-How to install time wheel media server implementation and run tck tests.
+= How to install MMS implementation and verify compliance with JSR 309 =
 
   # Checkout main git revision b7ab801ffca8
   # Compilation - to compile media server run mvn clean install under root folder.
