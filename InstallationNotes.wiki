@@ -1,7 +1,7 @@
 #labels mms,jsr309,certified,howto,build,run,media,server,mobicents
 = How to install MMS implementation and verify compliance with JSR 309 =
 
-  # Checkout main git revision b7ab801ffca8
+  # Checkout main git revision *b7ab801ffca8*
   # Compilation - to compile media server run mvn clean install under root folder.
   # Running - go to bootstrap/target/mms-server.dir folder and run run.sh or run.bat depending on OS.
   # JSR 309 TCK configuration - The JSR 309 TCK is located in jsr-309-tck folder.You will have to change 2 files : 
