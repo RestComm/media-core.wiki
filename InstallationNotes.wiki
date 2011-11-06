@@ -1,14 +1,13 @@
 #labels mms,jsr309,certified,howto,build,run,media,server,mobicents
-= How to install MMS implementation and verify compliance with JSR 309 =
+= How to install MMS and verify compliance with JSR 309 =
 
   # Download and install [http://ant.apache.org/ ant] and [http://maven.apache.org/ Maven]:
   # Checkout the media server source code from the main git repository, revision [https://code.google.com/p/mediaserver/source/browse/?r=b7ab801ffca891192a1f8dbc86da0c3a10571c80 b7ab801ffca8]
   # Lets assume $mediaserver is the root folder of the checked out media server code
   # Compilation - to compile media server run {{{ mvn clean install }}} under the {{{$mediaserver}}} folder.
-  # Running - go to {{{ $mediaserver/bootstrap/target/mms-server/bin/ }}} folder and run run.sh or run.bat depending on OS.
-  # Before running the TCK, check the JSR 309 implementation signature. Run the following from  {{{$mediaserver/jsr-309-tck}}}:
-    {{{java -cp deps/mscontrol.jar:coverage/sigtest.jar:tck.jar com.sun.tdk.signaturetest.SignatureTest -apiVersion V1.0 -FileName coverage/jsr309_api.sig}}}
-    * Success is indicated by "STATUS:Passed".
+  # Starting the media server - go to {{{ $mediaserver/bootstrap/target/mms-server/bin/ }}} and run
+    * {{{run.sh}}} , _or_ 
+    * {{{run.bat}}} depending on your OS
   # Configure the JSR 309 TCK:
     The JSR 309 TCK is located in $mediaserver/jsr-309-tck folder. You will have to change 2 files : 
     * mixeradaptertest.properties
@@ -17,17 +16,20 @@
   # After these configuration changes run from the same folder $mediaserver/jsr-309-tck:
     {{{ant -f build.xml}}}
     * Test report will be generated in {{{tck-reports/<date_time>/junit-noframes.html}}}
-  # Configuration notes.
+
+
+== Media Server Resources Configuration and Performance Tuning ==
+
   Under bootstrap/target/mms-server.dir/deploy you have server-beans.xml.
   You can set the following items :
-    * MGCP Transactions Pool size : under MGCP bean you have pool size. This property defines number of mgcp transactions that can be handled simultaniously ( in 20-40ms timeframe ).Higher load means more packets need to be handled , so this number may be incremented.
-    * Endpoints : number of endpoints for each type can be configured by changing name pattern.If you need 50 endpoints set [1..50] instead of values currently set.Name of endpoints can be changed in name patterns also.
-    * rtp connections pool size and local connectios pool size : you can configure how much connections each endpoint type can handle.Local Connection is used to connect 2 endpoints locally.Rtp Connection is used to create rtp connection to client.
+    * MGCP Transactions Pool size : under MGCP bean you have pool size. This property defines the number of mgcp transactions that can be handled simultaniously ( in 20-40ms timeframe ). Higher load means more packets need to be handled , so this number may be incremented.
+    * Endpoints : number of endpoints for each type can be configured by changing the name pattern. If you need 50 endpoints set [1..50] instead of the values currently set. The names of the endpoints can be changed in the name patterns also.
+    * RTP connections pool size and local connections pool size: you can configure how many connections each endpoint type can handle. Local Connection is used to connect 2 endpoints locally. RTP Connection is used to create RTP connection to a client.
 
-Current configuration comes with predefined values optimized for tck tests.
+The current configuration comes with predefined values optimized for the JSR 309 TCK run.
 
-Memory limitations : Default configuration comes with 256MB min and 512MB max.If you will increase number of endpoints/max connections allowed per endpoint high enough server may stuck in time of loading endpoints.You can increase the memory limits by changing one of the following:
-if you are running windows change following line in run.bat :
+Memory limitations : Default configuration comes with 256MB min and 512MB max. If you increase the number of endpoints/max connections allowed per endpoint high enough, the server may get stuck while  loading the endpoints. You can increase the memory limits by changing one of the following:
+if you are running wWindows change the following line in run.bat :
 
 set JAVA_OPTS=%JAVA_OPTS% -Xms128m -Xmx512m.
 
@@ -38,4 +40,4 @@ if you are running linux change following line in run.sh :
 JAVA_OPTS="$JAVA_OPTS -Xms256m -Xmx512m -Dsun.rmi.dgc.client.gcInterval=3600000 -Dsun.rmi.dgc.server.gcInterval=3600000"
 
 Both files are located in bootstrap/target/mms-server.dir/bin folder.
-If you are planning to modify source code and compile it several times you can make same changes in bootstrap/src/main/config/ folder for all 3 files ( run.sh,run.bat and server-beans.xml
+If you are planning to modify the source code and compile it several times you can make the same changes in bootstrap/src/main/config/ folder for all 3 files ( run.sh,run.bat and server-beans.xml
