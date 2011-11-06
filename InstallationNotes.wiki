@@ -4,7 +4,7 @@
   # Download and install [http://ant.apache.org/ ant] and [http://maven.apache.org/ Maven]:
   # Checkout the media server source code from the main git repository, revision [https://code.google.com/p/mediaserver/source/browse/?r=b7ab801ffca891192a1f8dbc86da0c3a10571c80 b7ab801ffca8]
   # Lets assume $mediaserver is the root folder of the checked out media server code
-  # Compilation - to compile media server run {{{ mvn clean install }}} under the {{{$mediaserver}}} folder.
+  # Building from source - to compile and build the media server run {{{ mvn clean install }}} under the {{{$mediaserver}}} folder.
   # Starting the media server - go to {{{ $mediaserver/bootstrap/target/mms-server/bin/ }}} and run
     * {{{run.sh}}} , _or_ 
     * {{{run.bat}}} depending on your OS
