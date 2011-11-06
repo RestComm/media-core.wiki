@@ -1,8 +1,9 @@
 #labels mms,jsr309,certified,howto,build,run,media,server,mobicents
 = How to install MMS implementation and verify compliance with JSR 309 =
 
-  # Checkout main git revision [https://code.google.com/p/mediaserver/source/browse/?r=b7ab801ffca891192a1f8dbc86da0c3a10571c80 b7ab801ffca8]
-  # Lets assume $mediaserver is the root folder of the checked out media server
+  # Download and install [http://ant.apache.org/ ant] and [http://maven.apache.org/ Maven]:
+  # Checkout the media server source code from the main git repository, revision [https://code.google.com/p/mediaserver/source/browse/?r=b7ab801ffca891192a1f8dbc86da0c3a10571c80 b7ab801ffca8]
+  # Lets assume $mediaserver is the root folder of the checked out media server code
   # Compilation - to compile media server run {{{ mvn clean install }}} under the {{{$mediaserver}}} folder.
   # Running - go to {{{ $mediaserver/bootstrap/target/mms-server/bin/ }}} folder and run run.sh or run.bat depending on OS.
   # Before running the TCK, check the JSR 309 implementation signature. Run the following from  {{{$mediaserver/jsr-309-tck}}}:
@@ -13,7 +14,9 @@
     * mixeradaptertest.properties
     * TCK.properties  
     In both of them replace file:///opt/mobsource/media/ with the value of $mediaserver.
-  # After these changes run launch-TCK.sh in the same folder to start the tests
+  # After these configuration changes run from the same folder $mediaserver/jsr-309-tck:
+    {{{ant -f build.xml}}}
+    * Test report will be generated in {{{tck-reports/<date_time>/junit-noframes.html}}}
   # Configuration notes.
   Under bootstrap/target/mms-server.dir/deploy you have server-beans.xml.
   You can set the following items :
