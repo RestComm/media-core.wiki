@@ -3,28 +3,59 @@
 
 = Introduction =
 
-Add your content here.
+This page describes how to setup a development environment with Eclipse in order to test and debug MMS. It is intended for MMS developers, enthusiasts and contributors who like to look under the hood and tune the engine.
+
+== Pulling the MMS source code ==
+
+The first step is naturally to pull the MMS source code from the git repository:
+{{{ http://code.google.com/p/mediaserver/source/checkout }}}
+
+Let's assume the root directory of the local git clone of MMS is 
+{{{ /Users/ivelin117/tools/mediaserver }}}
+
+The directory contents should looks something like this:
+
+{{{
+
+Ivo-Mac:mediaserver ivelin117$ ls 
+bootstrap		git-patch.sh		mvn.log
+chassis			io			pom.xml
+codecs			ivelin-cr2.diff		release
+component		jsr-309			resources
+controls		jsr-309-tck		scheduler
+endpoints		log			spi
+git-outgoing.sh		media-server-docs	test-suite
 
 
-= Details =
+}}}
 
 
-For MMS contributors: Setting up development a environment 
+== Installing Eclipse Enterprise Edition ===
 
-- git pull
-- Eclipse Maven plugin
-- Create maven projects from local git repo
-- setup run/debug parameters
-- start MMS
-- run unit tests
-- run jar 309 tests
-- set dev breakpoint in MMS
-- run MMS in debug mode
-- run a single unit test
-- run a single JSR 309 test
+The next step is to install a recent copy of Eclipse 
+
+== Installing the Eclipse Maven plugin ==
 
 
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+== Create maven projects in Eclpse from the local git repo ==
+
+== Setting up run/debug parameters in Eclipse ==
+
+== Starting MMS ==
+
+=== Starting from Eclipse ===
+
+=== Starting from the command line ===
+
+== Run the MMS unit tests ==
+
+== Running the JSR 309 tests ==
+
+
+== Running MMS in debug mode ==
+
+* Setting up debug breakpoints in MMS
+
+== Running a single unit test ==
+
+== Running a single JSR 309 test ==
