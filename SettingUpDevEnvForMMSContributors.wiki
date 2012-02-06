@@ -1,5 +1,5 @@
+#summary Setting up dev environment for MMS Contributors
 #labels MMS,Mobicents,TeleStax,MediaServer,MGCP,Eclipse,Debug,test
-Setting up dev environment for MMS Contributors
 
 = Introduction =
 
