@@ -7,11 +7,16 @@ This page describes how to setup a development environment with Eclipse in order
 
 == Pulling the MMS source code ==
 
-The first step is naturally to pull the MMS source code from the git repository:
-{{{ http://code.google.com/p/mediaserver/source/checkout }}}
+The first step is naturally to pull the MMS source code from the [http://code.google.com/p/mediaserver/source/checkout  git repository]:
+
+{{{ 
+http://code.google.com/p/mediaserver/source/checkout 
+}}}
 
 Let's assume the root directory of the local git clone of MMS is 
-{{{ /Users/ivelin117/tools/mediaserver }}}
+{{{ 
+/Users/ivelin117/tools/mediaserver 
+}}}
 
 The directory contents should looks something like this:
 
@@ -33,6 +38,8 @@ git-outgoing.sh		media-server-docs	test-suite
 == Installing Eclipse Enterprise Edition ===
 
 The next step is to install a recent copy of Eclipse 
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseJavaEEAbout.png
 
 == Installing the Eclipse Maven plugin ==
 
