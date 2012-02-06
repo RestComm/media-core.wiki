@@ -1,0 +1,30 @@
+#summary One-sentence summary of this page.
+#labels MMS,Mobicents,TeleStax,MediaServer,MGCP,Eclipse,Debug,test
+
+= Introduction =
+
+Add your content here.
+
+
+= Details =
+
+
+For MMS contributors: Setting up development a environment 
+
+- git pull
+- Eclipse Maven plugin
+- Create maven projects from local git repo
+- setup run/debug parameters
+- start MMS
+- run unit tests
+- run jar 309 tests
+- set dev breakpoint in MMS
+- run MMS in debug mode
+- run a single unit test
+- run a single JSR 309 test
+
+
+Add your content here.  Format your content with:
+  * Text in *bold* or _italic_
+  * Headings, paragraphs, and lists
+  * Automatic links to other wiki pages
