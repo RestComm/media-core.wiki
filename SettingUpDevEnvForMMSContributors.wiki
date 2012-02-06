@@ -1,5 +1,5 @@
-#summary One-sentence summary of this page.
 #labels MMS,Mobicents,TeleStax,MediaServer,MGCP,Eclipse,Debug,test
+Setting up dev environment for MMS Contributors
 
 = Introduction =
 
