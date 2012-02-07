@@ -37,14 +37,23 @@ git-outgoing.sh		media-server-docs	test-suite
 
 == Installing Eclipse Enterprise Edition ===
 
-The next step is to install a recent copy of Eclipse 
+The next step is to install a recent version of Eclipse for Java EE Developers. It is available for download from [http://www.eclipse.org/downloads/]. 
+
+After installing Eclipse, the About dialog should look similar to the following image:
 
 http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseJavaEEAbout.png
 
 == Installing the Eclipse Maven plugin ==
 
+MMS uses Maven for project build and dependency management.
 
-== Create maven projects in Eclpse from the local git repo ==
+The M2E plugin for Eclipse allows Maven project management within Eclipse. M2E is already pre-installed with Eclipse Indigo for Java Developers. At this time it does not ship with Eclipse for Java EE Developers, but that might change. Check your plug-in repository in Eclipse to see if M2E is already present. If not, you can download and install from: [http://www.eclipse.org/m2e/].
+
+== Create maven projects in Eclipse from the local git repo ==
+
+The next step is to import the MMS maven modules from the local git clone to the Eclipse workspace. Go to File > Import > Existing Maven Projects:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMaven2Import.png
 
 == Setting up run/debug parameters in Eclipse ==
 
