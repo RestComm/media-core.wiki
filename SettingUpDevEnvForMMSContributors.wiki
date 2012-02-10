@@ -69,6 +69,20 @@ http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseJDKCompi
 
 If you have projects that need to use an older version of the JDK, you can also set the compiler compliance level just for the MMS maven projects.
 
+== Setting up a Maven build target in Eclipse ==
+
+To build the full MMS code base, you would need to setup a Maven build target. Go to Run > Run Configuration... Select Maven Build type and create a new configuration. Now setup the Maven parameters in the Main tab. The configuration screen should look like this:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMavenBuildTarget.png
+
+You can now build and package MMS by running this new {{{ mediaserver }}} target. Be patient. The build cleans up everything, compiles from scratch, packages and runs all unit tests. It takes a few minutes, but it is well worth the wait. Its better to invest a little extra time in thinking the code changes through before and while running the full build, rather than looking for a quick shortcut to build the project.
+
+== Building MMS from the command line ==
+
+Alternatively you can build MMS from the command line like so:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/CommandLineMavenBuildTarget.png
+
 == Setting up run/debug parameters in Eclipse ==
 
 The next step is to prepare Eclipse for running and debugging MMS. Go to Run > Debug Configuration... Select Java Application in the list of debug target types and press the New button to create a new configuration of the Java Application type. You can name it "MMS Main" or something else that makes sense to you. There are two important tabs to setup in the new configuration. In the Main tab, select project {{{ bootstrap }}} from your Eclipse workspace. Then set the main class to {{{ org.mobicents.media.server.bootstrap.Main }}}. The screen should look like this:
@@ -85,22 +99,44 @@ The screen should look like this:
 
 http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseDebugConfig2.png
 
+== Starting MMS in Debug mode from Eclipse ==
 
-== Starting MMS ==
+Now we have come along far enough to be able to run and debug MMS. To start MMS in debug mode and test that it works, let's setup a breakpoint in its main class. If all is well, after setting the breakpoint and starting a debug target, you should see a screen similar to:
 
-=== Starting from Eclipse ===
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMMSBreakpoint.png
 
-=== Starting from the command line ===
+=== Starting MMS from the command line ===
 
-== Run the MMS unit tests ==
+You can also start MMS from the command line if you prefer:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/StartMMSCommandLine.png
 
 == Running the JSR 309 tests ==
 
+MMS is fully compliant with JSR 309 - Media Server Control API. You can verify yourself by running the full JSR 309 test suite. First start MMS. Then from the command line, go to the JSR 309 TCK directory and run the ant junit target like so:
 
-== Running MMS in debug mode ==
+{{{
 
-* Setting up debug breakpoints in MMS
+/Users/ivelin117/tools/mediaserver/jsr-309-tck
+Ivo-Mac:jsr-309-tck ivelin117$ ant -f build.xmlBuildfile: /Users/ivelin117/tools/mediaserver/jsr-309-tck/build.xml
 
-== Running a single unit test ==
+}}}
 
 == Running a single JSR 309 test ==
+
+To run a single JSR 309 test from the command line, you can use this example:
+
+{{{
+
+ant -f build.xml -Drun.testlist=com/hp/opencall/jmsc/test/mandatory/functional/mediagroup/PlayerTest.class
+
+}}}
+
+It is sometimes helpful to run a single test from Eclipse in order to step through either the test or the MMS code or both. For that, you would need to setup a new Run/Debug Configuration target of type JUnit test. It would look like this:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/JSR309JunitEclipse.png
+
+
+== Summary ==
+
+Hopefully this document was able to speed up the setup time for folks eager to get their hands on MMS and see what it is made of. Contributions to MMS and proposals for improvements to this document are most welcome!
