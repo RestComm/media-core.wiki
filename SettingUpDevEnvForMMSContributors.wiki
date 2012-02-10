@@ -1,5 +1,5 @@
 #summary Setting up development environment for MMS Contributors
-#labels MMS,Mobicents,TeleStax,MediaServer,MGCP,Eclipse,Debug,test
+#labels MMS,Mobicents,TeleStax,MediaServer,MGCP,Eclipse,Debug,test,JSR309,Media,Server,Control
 
 = Introduction =
 
@@ -71,6 +71,19 @@ If you have projects that need to use an older version of the JDK, you can also 
 
 == Setting up run/debug parameters in Eclipse ==
 
+The next step is to prepare Eclipse for running and debugging MMS. Go to Run > Debug Configuration... Select Java Application in the list of debug target types and press the New button to create a new configuration of the Java Application type. You can name it "MMS Main" or something else that makes sense to you. There are two important tabs to setup in the new configuration. In the Main tab, select project {{{ bootstrap }}} from your Eclipse workspace. Then set the main class to {{{ org.mobicents.media.server.bootstrap.Main }}}. The screen should look like this:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseDebugConfig1.png
+
+Then populate the VM arguments field in the (x)=Arguments tab. A reasonable default value is:
+
+{{{
+-DMMS_HOME=/Users/ivelin117/tools/mediaserver/bootstrap/target/mms-server -Xms256m -Xmx512m -Dsun.rmi.dgc.client.gcInterval=3600000 -Dsun.rmi.dgc.server.gcInterval=3600000
+}}}
+
+The screen should look like this:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseDebugConfig2.png
 
 
 == Starting MMS ==
