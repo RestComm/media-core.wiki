@@ -18,7 +18,7 @@ Let's assume the root directory of the local git clone of MMS is
 /Users/ivelin117/tools/mediaserver 
 }}}
 
-The directory contents should looks something like this:
+After performing {{{ git clone }}} the directory contents should looks something like this:
 
 {{{
 
@@ -55,7 +55,23 @@ The next step is to import the MMS maven modules from the local git clone to the
 
 http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMaven2Import.png
 
+The next screen should look similar to:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMaven2ImportPage2.png
+
+Finish the rest of the wizard with its default options.
+
+== Setting up the Eclipse Project to use JVM 1.6 ==
+
+Make sure that you have JDK 1.6 or later installed on your machine. Otherwise you will see compile errors in the MMS code. It is possible that your Eclipse by default picked up an older version of the JVM, which results in compile errors in Eclipse. To resolve that, go to Eclipse Preferences > Java > Compiler and set the Compiler compliance level to 1.6. The dialog should look similar to the following screenshot:
+
+http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseJDKCompilerComplianceLevel.png
+
+If you have projects that need to use an older version of the JDK, you can also set the compiler compliance level just for the MMS maven projects.
+
 == Setting up run/debug parameters in Eclipse ==
+
+
 
 == Starting MMS ==
 
