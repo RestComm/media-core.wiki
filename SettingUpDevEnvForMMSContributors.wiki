@@ -105,6 +105,8 @@ Now we have come along far enough to be able to run and debug MMS. To start MMS 
 
 http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMMSBreakpoint.png
 
+As MMS is inherently multi threaded you may want to select Suspend VM in Breakpoint options instead of the default Suspend Thread setting.
+
 === Starting MMS from the command line ===
 
 You can also start MMS from the command line if you prefer:
