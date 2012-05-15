@@ -1,4 +1,4 @@
-#labels mms,jsr309,certified,howto,build,run,media,server,mobicents
+#labels mms,jsr309,certified,howto,build,run,media,server,mobicents,configuration,installation
 = Binding to Network Interface instead of localhost =
 
 If you need to bind to a network interface (ie 192.168.0.12 by example), you need to edit the {{{$MMS_HOME/deploy/server-bans.xml}}} as the server currently doesn't support -b option as in JBoss to bind to a specific network interface. 2 Beans need to be modified :
