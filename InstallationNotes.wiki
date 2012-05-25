@@ -33,7 +33,7 @@ To fix it, you need to remove the backup file ie {{{$MMS_HOME/deploy/server-bans
 
   Under {{{bootstrap/target/mms-server.dir/deploy}}} you have {{{server-beans.xml}}}.
   You can set the following items :
-    * MGCP Transactions Pool size : under MGCP bean you have pool size. This property defines the number of mgcp transactions that can be handled simultaniously ( in 20-40ms timeframe ). Higher load means more packets need to be handled , so this number may be incremented.
+    * MGCP Transactions Pool size : under MGCP bean you have pool size. This property defines the number of mgcp transactions that can be handled simultaniously ( in 20-40ms timeframe ). Higher load means more packets need to be handled , so this number may be incremented. Public Discussion on tuning of this value https://groups.google.com/d/topic/mobicents-public/Jh7kg-C17EY/discussion
     * Endpoints : number of endpoints for each type can be configured by changing the name pattern. If you need 50 endpoints set [1..50] instead of the values currently set. The names of the endpoints can be changed in the name patterns also.
     * RTP connections pool size and local connections pool size: you can configure how many connections each endpoint type can handle. Local Connection is used to connect 2 endpoints locally. RTP Connection is used to create RTP connection to a client.
 
