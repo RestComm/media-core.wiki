@@ -120,7 +120,8 @@ MMS is fully compliant with JSR 309 - Media Server Control API. You can verify y
 {{{
 
 /Users/ivelin117/tools/mediaserver/jsr-309-tck
-Ivo-Mac:jsr-309-tck ivelin117$ ant -f build.xmlBuildfile: /Users/ivelin117/tools/mediaserver/jsr-309-tck/build.xml
+Ivo-Mac:jsr-309-tck ivelin117$ ant -f build.xml
+Buildfile: /Users/ivelin117/tools/mediaserver/jsr-309-tck/build.xml
 
 }}}
 
