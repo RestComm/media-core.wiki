@@ -3,7 +3,7 @@
 
 = Introduction =
 
-This page describes how to setup a development environment with Eclipse in order to test and debug MMS. It is intended for MMS developers, enthusiasts and contributors who like to look under the hood and tune the engine
+This page describes how to setup a development environment with Eclipse in order to test and debug MMS. It is intended for MMS developers, enthusiasts and contributors who like to look under the hood and tune the engine.
 
 == Pulling the MMS source code ==
 
@@ -106,6 +106,22 @@ Now we have come along far enough to be able to run and debug MMS. To start MMS 
 http://wiki.mediaserver.googlecode.com/git-history/master/images/EclipseMMSBreakpoint.png
 
 As MMS is inherently multi threaded you may want to select Suspend VM in Breakpoint options instead of the default Suspend Thread setting.
+
+== Enabling MMS remote debugging ==
+
+In order to debug an already running MMS server, you need to enable remote debugging from the MMS run script and properly setup Debug Configurations in eclipse:
+
+1. Edit **$MMS_HOME/bin/run.sh** by uncommenting the following line
+
+ #JAVA_OPTS="$JAVA_OPTS -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n"
+
+Notice that this means you will have to attach the debugger to port 8787
+
+2. Open eclipse and load the Mobicents MS project. Make sure the version loaded in eclipse is the same as the one you're running!
+
+3. In eclipse go to Run > Debug Configurations > Remote Java Application.
+
+4. Then double-click and create new. Select the address and port (8787) you want to listen to and chose the modules you want to debug.
 
 === Starting MMS from the command line ===
 
