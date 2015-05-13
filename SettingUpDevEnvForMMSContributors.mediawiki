@@ -3,7 +3,7 @@
 
 = Introduction =
 
-This page describes how to setup a development environment with Eclipse in order to test and debug MMS. It is intended for MMS developers, enthusiasts and contributors who like to look under the hood and tune the engine.
+This page describes how to setup a development environment with Eclipse in order to test and debug MMS. It is intended for MMS developers, enthusiasts and contributors who like to look under the hood and tune the engine
 
 == Pulling the MMS source code ==
 
