@@ -35,7 +35,7 @@ git-outgoing.sh		media-server-docs	test-suite
 }}}
 
 
-== Installing Eclipse Enterprise Edition ===
+== Installing Eclipse Enterprise Edition ==
 
 The next step is to install a recent version of Eclipse for Java EE Developers. It is available for download from [http://www.eclipse.org/downloads/]. 
 
@@ -117,7 +117,7 @@ http://wiki.mediaserver.googlecode.com/git-history/master/images/StartMMSCommand
 
 In order to debug an already running MMS server, you need to enable remote debugging from the MMS run script and properly setup Debug Configurations in eclipse:
 
-1. Edit '$MMS_HOME/bin/run.sh' by uncommenting the following line
+1. Edit $MMS_HOME/bin/run.sh by uncommenting the following line
 
  #JAVA_OPTS="$JAVA_OPTS -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n"
 
