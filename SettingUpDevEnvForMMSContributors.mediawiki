@@ -160,4 +160,4 @@ http://wiki.mediaserver.googlecode.com/git-history/master/images/JSR309JunitEcli
 
 Hopefully this document was able to speed up the setup time for folks eager to get their hands on MMS and see what it is made of. Contributions to MMS and proposals for improvements to this document are most welcome!
 
-### TODO: Update Missing Screenshot Links !
+* TODO: Update Missing Screenshot Links !
