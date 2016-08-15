@@ -1,6 +1,8 @@
 #summary Setting up development environment for MMS Contributors
 #labels MMS,Mobicents,TeleStax,MediaServer,MGCP,Eclipse,Debug,test,JSR309,Media,Server,Control
 
+### TODO: Update Missing Screenshot Links !
+
 = Introduction =
 
 This page describes how to setup a development environment with Eclipse in order to test and debug MMS. It is intended for MMS developers, enthusiasts and contributors who like to look under the hood and tune the engine.
