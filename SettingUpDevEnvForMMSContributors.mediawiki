@@ -41,7 +41,7 @@ The next step is to install a recent version of Eclipse for Java EE Developers. 
 
 After installing Eclipse, the About dialog should look similar to the following image:
 
-![](https://raw.githubusercontent.com/wiki/RestComm/mediaserver/images/EclipseJavaEEAbout.png)
+![x](https://raw.githubusercontent.com/wiki/RestComm/mediaserver/images/EclipseJavaEEAbout.png)
 
 == Installing the Eclipse Maven plugin ==
 
